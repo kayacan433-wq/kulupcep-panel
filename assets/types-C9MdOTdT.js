@@ -1,0 +1,1 @@
+function e(e,t){let n=e?.guardianConsent;if(!n?.grantedAt||n.withdrawnAt)return!1;if(!n.consents)return!0;let r=n.consents[t];return!!r&&!r.withdrawnAt}var t={1:`Başlangıç seviyesinde`,2:`Gelişim gösteriyor`,3:`İstikrarsız`,4:`Beklenen seviyede`,5:`İyi seviyede`,6:`Çok iyi seviyede`,7:`Üst düzey potansiyel`};export{e as n,t};

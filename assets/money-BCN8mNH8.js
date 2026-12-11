@@ -1,0 +1,1 @@
+function e(e,t=`tr-TR`,n=`₺`){return`${(e/100).toLocaleString(t,{minimumFractionDigits:2,maximumFractionDigits:2})} ${n}`}function t(e,t=`tr-TR`,n=2){return Number.isFinite(e)?e.toLocaleString(t,{maximumFractionDigits:n}):String(e)}export{t as n,e as t};
