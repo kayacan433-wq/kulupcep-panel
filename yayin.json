@@ -1,10 +1,10 @@
 {
   "hedef": "panel",
   "alan": "admin.kulupcep.com",
-  "kaynak_commit": "fe11af2f3227814f59c1eabb24756b32d6a21d0c",
+  "kaynak_commit": "fb078ea3d1d12d81875cfa9ad34b79992ce9afba",
   "kaynak_dal": "main",
   "kirli": false,
-  "derleme_zamani": "2026-12-12T14:03:37.106Z",
+  "derleme_zamani": "2026-12-13T00:45:24.293Z",
   "supabase_host": "vacclpalhraqrndlgjeh.supabase.co",
-  "kimlik": "panel-fe11af2f32-20261212140337"
+  "kimlik": "panel-fb078ea3d1-20261213004524"
 }
