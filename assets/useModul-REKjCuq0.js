@@ -1,1 +1,0 @@
-import{a as e,s as t}from"./jsx-runtime-87zwnloe.js";import{M as n,j as r}from"./ui--PdTA4jY.js";var i=t(e(),1),a=e=>n(()=>e());function o(e){return(0,i.useSyncExternalStore)(a,()=>r(e))}export{o as t};
